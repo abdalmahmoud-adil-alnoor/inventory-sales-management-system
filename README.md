@@ -17,3 +17,7 @@ This repository contains the Inventory Sales Management System project package (
 ## Credit
 
 Created by **Abdalmahmoud** ([@abdalmahmoud-adil-alnoor](https://github.com/abdalmahmoud-adil-alnoor)).
+
+## Portfolio
+
+Project page: [Inventory and Sales Management System by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/inventory-sales-management-system/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/inventory-sales-management-system/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
