@@ -1,0 +1,3 @@
+# No third party dependencies. Python 3.10+ standard library only.
+# Inventory and Sales Management System by Abdalmahmoud Adil Alnoor Suliman
+# Pillow is only needed to regenerate assets with make-assets.py.
