@@ -8,6 +8,8 @@ Designed and developed by **Abdalmahmoud Adil Alnoor Suliman**.
 
 تصميم وتطوير **عبدالمحمود عادل النور سليمان**.
 
+Project page: [English project page](https://abdalmahmoud-adil.pages.dev/en/projects/inventory-sales-management-system/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/inventory-sales-management-system/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)
+
 ## Honest demo data
 
 Every seeded product, customer, supplier, invoice and stock figure is demo data created for this project. Amounts are in Saudi Riyal. Prices exclude VAT, and Saudi VAT at 15 percent is added at checkout after any discount.
